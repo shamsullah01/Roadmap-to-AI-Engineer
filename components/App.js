@@ -3,6 +3,7 @@
 import Roadmap from "./Roadmap";
 import ThemeToggle from "./ThemeToggle";
 import Quiz from "./Quiz";
+import Certificate from "./Certificate";
 import { STAGES } from "../lib/data";
 import { useProgress } from "../lib/useProgress";
 
@@ -113,6 +114,21 @@ export default function App() {
           </span>
         </div>
         <Quiz addXp={p.addXp} />
+      </section>
+
+      <section className="shell certificate-section" id="certificate-section">
+        <div className="checkpoint-head">
+          <h2>Certificate</h2>
+          <span className="mono">
+            finish every topic and the credential is yours — name it, print it, keep it.
+          </span>
+        </div>
+        <Certificate
+          complete={p.complete}
+          totalTopics={p.totalTopics}
+          xp={p.xp}
+          level={p.level}
+        />
       </section>
 
       <footer className="shell footer">
